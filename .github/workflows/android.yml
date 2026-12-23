@@ -14,10 +14,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-          cache: npm
 
       - name: Install JS deps
-        run: npm install
+        run: npm install --no-fund --no-audit
 
       - name: Build web assets
         run: npm run build
@@ -45,3 +44,4 @@ jobs:
         with:
           name: black-sirocco-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

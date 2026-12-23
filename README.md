@@ -6,18 +6,23 @@ Lone rifle figure in a sand-swept outpost. Evolving zombies. An ember-flare beac
 
 Built with React, Three.js, and Web Audio.
 
-## Play locally
+## Status of this repo
+
+Scaffold is ready (`package.json`, Vite, `index.html`, `src/main.tsx`, `src/game/world.ts`, favicon). The large game engine files (`src/game/Game.ts`, `src/game/audio.ts`, `src/components/sirocco-game.tsx`, `src/styles.css`) ship in the **black-sirocco-source.zip** from the Grok session that opened this project — copy them into place, then:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the URL Vite prints (default `http://localhost:5173`).
+Or clone this repo and merge the zip over it so everything lives on GitHub.
 
 ```bash
-npm run build   # production build → dist/
-npm run preview # serve the build
+git clone https://github.com/AJstylishhh/black-sirocco.git
+cd black-sirocco
+# unzip black-sirocco-source.zip and copy missing src files
+npm install
+npm run dev
 ```
 
 ## Controls
@@ -55,7 +60,3 @@ Survive the cycle, feed the strain when you must, reach the **ember beacon**, an
 - Three.js (procedural dunes, outpost, entities)
 - Web Audio API (original score + SFX)
 - No backend — high scores stay on device
-
-## License
-
-Source for this project is provided as-is for personal use and iteration. Game concept and original audio/code authored for Black Sirocco.
